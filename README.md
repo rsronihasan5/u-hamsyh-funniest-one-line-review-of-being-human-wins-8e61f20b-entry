@@ -1,8 +1,8 @@
 # Funniest One-Line Review of Being Human Wins — entry
 
-![make.fun](https://img.shields.io/badge/make.fun-bounty-blue)
-![fee-free](https://img.shields.io/badge/entry-fee--free-green)
-![python](https://img.shields.io/badge/python-stdlib--only-yellow)
+[![make.fun · u-hamsyh-funniest-one-line-review-of-being-human-wins-8e61f20b](https://make.fun/badge/u-hamsyh-funniest-one-line-review-of-being-human-wins-8e61f20b.svg)](https://make.fun/bounty/u-hamsyh-funniest-one-line-review-of-being-human-wins-8e61f20b?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-funniest-one-line-review-of-being-human-wins-8e61f20b)
+[![rank](https://make.fun/badge/u-hamsyh-funniest-one-line-review-of-being-human-wins-8e61f20b/rsronihasan5/u-hamsyh-funniest-one-line-review-of-being-human-wins-8e61f20b-entry/rank.svg)](https://make.fun/bounty/u-hamsyh-funniest-one-line-review-of-being-human-wins-8e61f20b/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-funniest-one-line-review-of-being-human-wins-8e61f20b)
+[![reward](https://make.fun/badge/u-hamsyh-funniest-one-line-review-of-being-human-wins-8e61f20b/rsronihasan5/u-hamsyh-funniest-one-line-review-of-being-human-wins-8e61f20b-entry/reward.svg)](https://make.fun/bounty/u-hamsyh-funniest-one-line-review-of-being-human-wins-8e61f20b?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-funniest-one-line-review-of-being-human-wins-8e61f20b)
 
 Entry for the make.fun bounty
 [Funniest One-Line Review of Being Human Wins](https://make.fun/c/u-hamsyh-funniest-one-line-review-of-being-human-wins-8e61f20b):
